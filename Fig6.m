@@ -134,14 +134,14 @@ idx = (n_pad+1):(M-n_pad);        % plages sans bords (legacy; not used here)
 
 % NOTE: The following loops are *intentionally* restricted to a single SNR,
 % a single method, and a single Monte Carlo trial (as in the provided code):
-for indsnr = 1%:length(SNRt)
+for indsnr = 1:length(SNRt)
   fprintf(1, "+ SNR=%d dB \n", SNRt(indsnr));
-  SNRi = 20%SNRt(indsnr);   % fixed SNR for this run (as in original code)
+  SNRi = SNRt(indsnr);   % fixed SNR for this run (as in original code)
 
-  for ind_met = 5%1:length(methods_to_use)
+  for ind_met = 1:length(methods_to_use)
     RMSE = zeros(MCrep,1);
 
-    for it = 1%:MCrep
+    for it = 1:MCrep
       clc;
       disp(strcat(['Method : ', methods_name{ind_met}]));                        % progress info
       disp(strcat(['SNR : ',num2str(indsnr),' / ',num2str(length(SNRt))]));      % progress info
