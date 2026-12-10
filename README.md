@@ -1,5 +1,27 @@
 # Breaking Toeplitz to See Ridges
 
+> [!IMPORTANT]
+> **Notice regarding the numerical experiments (December 10, 2026)**
+>
+> An error has been identified in the numerical experiments associated
+> with this paper. Real-valued Gaussian noise was inadvertently added
+> to complex-valued synthetic signals, leaving their imaginary parts
+> unaffected.
+>
+> This error significantly affects the reported experimental performance,
+> particularly at very low SNRs. The theoretical results concerning
+> the BTTB covariance structure and its disruption by deterministic
+> signals remain valid.
+>
+> The affected experiments are currently being reassessed using the
+> appropriate noise model. Until corrected results are available,
+> the reported experimental performance should be interpreted with caution.
+>
+> We apologize for this error and thank Dominique Fourer for bringing
+> it to our attention.
+
+
+
 This repository provides the MATLAB implementation used in the paper:
 
 **Q. Legros and K. A. Meraim.** _Breaking Toeplitz to See Ridges._ Proc. IEEE TSP 2026.
