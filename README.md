@@ -1,24 +1,22 @@
 # Breaking Toeplitz to See Ridges
 
 > [!IMPORTANT]
-> **Notice regarding the numerical experiments (December 10, 2026)**
+> **Update regarding the numerical experiments (December 22, 2026)**
 >
-> An error has been identified in the numerical experiments associated
-> with this paper. Real-valued Gaussian noise was inadvertently added
-> to complex-valued synthetic signals, leaving their imaginary parts
-> unaffected.
+> A noise generation error was identified in the simulations
+> corresponding to Figs. 2–4 and 6–8 of the original article,
+> where real-valued noise was inadvertently added to complex-valued
+> signals. This led to an overestimation of the detection performance
+> at very low SNRs.
 >
-> This error significantly affects the reported experimental performance,
-> particularly at very low SNRs. The theoretical results concerning
-> the BTTB covariance structure and its disruption by deterministic
-> signals remain valid.
+> The theoretical results concerning the BTTB covariance structure
+> and its disruption by deterministic signals are unaffected by
+> this simulation error.
 >
-> The affected experiments are currently being reassessed using the
-> appropriate noise model. Until corrected results are available,
-> the reported experimental performance should be interpreted with caution.
+> The corrected implementations and numerical results are now
+> available in the [correction](./correction) directory.
 >
-> We apologize for this error and thank Dominique Fourer for bringing
-> it to our attention.
+> We thank Dominique Fourer for bringing this error to our attention.
 
 
 
